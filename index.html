@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Taltoula</title>
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe0eb, #f5b8cf);
+    font-family: Georgia, serif;
+}
+
+.container {
+    text-align: center;
+    animation: appear 2s ease;
+}
+
+.heart {
+    color: #e75480;
+    font-size: 90px;
+    animation: beat 1s infinite;
+    text-shadow: 0 0 25px #ff80aa;
+}
+
+h1 {
+    color: #b83261;
+    font-size: 35px;
+    margin-top: 20px;
+    text-shadow: 0 0 10px white;
+}
+
+@keyframes beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">&hearts;</div>
+    <h1>I love you, my taltoula.</h1>
+</div>
+
+</body>
+</html>
